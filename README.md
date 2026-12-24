@@ -50,7 +50,7 @@ The proposed autonomous measurement loop combines embedded bioelectronics with g
 ## Team
 
 - **John Puryear:** biology and computation. Designed and trained the model.
-- **Max:** engineering. Got the model running live in the browser.
+- **Max:** engineering. Got a synthetic rollout to run in browser by utilizing the values from the real model.
 - **Eliy Miller:** product and business. Designed the site and the go-to-market plan.
 
 ## AI tools used
